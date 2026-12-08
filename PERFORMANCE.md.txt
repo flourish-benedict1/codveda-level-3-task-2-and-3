@@ -1,0 +1,27 @@
+# Level 3 Task 2 - Performance Optimization
+Project: Bootstrap Portfolio (Level 2 Task 3)
+By: Flourish Benedict
+
+## Before
+- No lazy loading
+- Images had no width / height, page was jumping
+- JS was blocking the page from loading
+- No preconnect to CDN
+
+## Optimizations I Made
+1. Lazy loading on 3 project images - loading="lazy"
+2. Added width + height to all images to reduce CLS (page jumping)
+3. Preconnect + preload for Bootstrap CDN so it loads faster
+4. Added defer to Bootstrap JS so HTML loads first
+5. Minified inline CSS
+6. Added meta description + alt text for SEO and accessibility
+7. Updated About Me text - Finished Level 1 and Level 2, now on Level 3
+
+## After
+- Faster First Paint
+- Lower CLS
+- Better Lighthouse Score
+- Same design, no visual change
+
+## How to Test
+Chrome > Inspect > Lighthouse > Performance > Run
